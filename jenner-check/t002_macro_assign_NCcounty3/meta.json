@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_macro_assign_NCcounty3",
+  "source_file": "Macros/assign_NCcounty3.sas",
+  "source_blob_sha": "e46fb6918001ea05a30ab87d6659bdcde1ebedc8",
+  "source_commit": "472486697f961a8331f5fce7412cc01d2fc82d83",
+  "tier": "mock_data",
+  "notes": "Caller for repo macro assign_NCcounty3 (NC single-PUMA code upuma -> county-group label). Mock frame of 7 upuma codes incl. shared-group PUMAs and an unmatched code (OTHERWISE). No external data needed."
+}

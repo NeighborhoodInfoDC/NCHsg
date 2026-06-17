@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-17T17:31:57.210347Z",
+  "_captured_run_id": "r_019ed6a356bd75e09e849ee071e5f676",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote nc_county_assigned (7 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 7 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
