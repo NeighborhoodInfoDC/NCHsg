@@ -1,0 +1,27 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA nc_households
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote nc_households (7 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA nc_hud_inc
+
+
+NOTE: Read 7 rows from nc_households.
+NOTE: Wrote nc_hud_inc (7 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_hud_inc.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=nc_hud_inc
+
+NOTE: PROC PRINT completed: 7 observations printed, 4 variables

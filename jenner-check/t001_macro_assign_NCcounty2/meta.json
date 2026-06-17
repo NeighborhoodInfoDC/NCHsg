@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_macro_assign_NCcounty2",
+  "source_file": "Macros/assign_NCcounty2.sas",
+  "source_blob_sha": "909bbe32ae447ad8f85f060b7ebe41956b215a32",
+  "source_commit": "472486697f961a8331f5fce7412cc01d2fc82d83",
+  "tier": "mock_data",
+  "notes": "Caller for repo macro assign_NCcounty2 (NC county FIPS -> PUMA-range label). Mock frame of 7 county_char codes incl. multi-PUMA, single-PUMA, and an unmatched code (OTHERWISE). No external data needed."
+}

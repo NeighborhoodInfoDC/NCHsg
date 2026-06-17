@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_macro_hud_inc_NCState",
+  "source_file": "Macros/Hud_inc_NCState.sas",
+  "source_blob_sha": "053337b20dc13f1508c843094e5c4bc2d14c4d4a",
+  "source_commit": "472486697f961a8331f5fce7412cc01d2fc82d83",
+  "tier": "mock_data",
+  "notes": "Caller for repo macro Hud_inc_NCState (household -> HUD income category 1..6 / .N). Mock frame supplies an AMI threshold ladder (ELI/l50/l80 by family size) and a spread of incomes incl. an income-not-reported record. No external data needed."
+}
